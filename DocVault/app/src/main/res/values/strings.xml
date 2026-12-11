@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻资料库</string>
+    <string name="root_name">我的资料库</string>
+    <string name="import_files">导入文件</string>
+    <string name="new_space">新建空间</string>
+    <string name="search_hint">搜索当前空间…</string>
+    <string name="rename">重命名</string>
+    <string name="move">移动</string>
+    <string name="delete">删除</string>
+    <string name="empty_title">这里还是空的</string>
+    <string name="empty_hint">点「导入文件」添加资料，或新建空间分类</string>
+    <string name="name_hint">输入名称</string>
+    <string name="create">创建</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="import_done">已导入 %1$d 个文件</string>
+    <string name="import_fail">导入失败 %1$d 个</string>
+    <string name="too_large">文件超过 100 MB，已跳过</string>
+    <string name="copy_fail">复制失败，已跳过</string>
+    <string name="file_missing">文件已丢失</string>
+    <string name="unsupported">该文件类型暂不支持预览</string>
+    <string name="delete_space_confirm">删除「%1$s」及其全部子空间和文件？</string>
+    <string name="delete_file_confirm">删除「%1$s」？</string>
+    <string name="deleted">已删除</string>
+    <string name="saved">已保存</string>
+    <string name="moved">已移动</string>
+    <string name="prev">上一页</string>
+    <string name="next">下一页</string>
+    <string name="page">第 %1$d / %2$d 页</string>
+    <string name="preview_error">无法打开预览</string>
+    <string name="text_truncated">文件过大，仅显示前 2 MB</string>
+    <string name="no_result">没有匹配的文件</string>
+    <string name="space_label">空间</string>
+    <string name="file_label">文件</string>
+    <string name="close">关闭</string>
+    <string name="drawer">目录</string>
+    <string name="drawer_title">快速跳转</string>
+    <string name="drawer_hint">点击一级空间直接打开</string>
+    <string name="open_external">其他应用打开</string>
+    <string name="open_external_hint">放大或清晰度不足时，可交给浏览器 / WPS 打开</string>
+    <string name="no_open_app">没有找到可以打开该文件的应用</string>
+    <string name="zoom_hint">双击或双指放大，拖动查看细节</string>
+    <string name="office_empty">文档中没有可提取的文字，可能有图片或使用了旧格式</string>
+    <string name="office_error">文档解析失败，可点右上角「其他应用打开」查看原版</string>
+</resources>

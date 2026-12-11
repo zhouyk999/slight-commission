@@ -1,0 +1,13 @@
+# 本地 SDK 路径，机器相关，不入库
+local.properties
+
+# Gradle / 构建产物
+.gradle/
+build/
+**/build/
+*.iml
+.idea/
+
+# 本机临时文件
+*.log
+.DS_Store

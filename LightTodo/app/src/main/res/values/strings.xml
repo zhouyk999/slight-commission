@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻待办</string>
+    <string name="quick_hint">快速添加待办，回车即创建</string>
+    <string name="add">添加</string>
+    <string name="advanced">详细</string>
+    <string name="tab_all">全部</string>
+    <string name="tab_today">今天</string>
+    <string name="tab_done">已完成</string>
+    <string name="empty_title">还没有待办</string>
+    <string name="empty_hint">在上方输入内容，回车即可快速创建</string>
+    <string name="deadline">截止时间</string>
+    <string name="repeat">重复周期</string>
+    <string name="repeat_none">不重复</string>
+    <string name="repeat_daily">每天</string>
+    <string name="repeat_weekly">每周</string>
+    <string name="repeat_monthly">每月</string>
+    <string name="repeat_custom">自定义</string>
+    <string name="has_deadline">设置截止时间</string>
+    <string name="custom_days">每 N 天重复</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="delete_confirm">确定删除「%1$s」吗？</string>
+    <string name="edit">编辑</string>
+    <string name="overdue">已逾期</string>
+    <string name="done_count">已完成</string>
+    <string name="repeat_times">已完成 %1$d 次</string>
+    <string name="no_deadline">无时限</string>
+    <string name="due_prefix">截止</string>
+    <string name="permission_msg">允许通知后，到点会提醒你</string>
+    <string name="reminder_channel">待办提醒</string>
+    <string name="reminder_title">待办提醒</string>
+    <string name="notification_text">时间到，记得完成待办</string>
+    <string name="new_todo">新建待办</string>
+    <string name="edit_todo">编辑待办</string>
+    <string name="title_empty">请输入待办内容</string>
+    <string name="saved">已保存</string>
+    <string name="deleted">已删除</string>
+    <string name="today_count">今日待办 %1$d 项 · 已完成 %2$d 项</string>
+</resources>

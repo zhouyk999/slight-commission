@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5B6EF5</color>
+    <color name="primary_dark">#4959D6</color>
+    <color name="accent">#FF7A59</color>
+    <color name="bg">#F4F5FA</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text_primary">#1F2330</color>
+    <color name="text_secondary">#7A8093</color>
+    <color name="border">#E3E6F0</color>
+    <color name="overdue">#E5484D</color>
+    <color name="chip_off">#E9ECF6</color>
+</resources>
